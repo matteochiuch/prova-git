@@ -1,0 +1,15 @@
+
+
+
+# ambiente virtuale
+.venv/
+
+# dati
+data/
+*.csv
+
+# segreti
+.env
+
+# file temporanei di Python
+__pycache__/
