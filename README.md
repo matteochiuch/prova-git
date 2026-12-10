@@ -6,3 +6,4 @@ Repository di esercizio per imparare Git:
 - risoluzione dei conflitti
 - .gitignore
 - pull request
+- commit atomici
