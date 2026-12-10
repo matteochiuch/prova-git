@@ -11,4 +11,6 @@ def moltiplica(a, b):
 
 
 def media(valori):
+    if not valori:
+        return 0
     return sum(valori) / len(valori)
